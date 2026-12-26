@@ -23,7 +23,7 @@ Fast, lightweight, privacy-first software with zero telemetry, no bloat, and hon
 
 ## Chrome Extensions (20 MV3 Tools, 0% Telemetry)
 
-Currently hitting the default Chrome Web Store **2/2 publisher limit**, so these two flagships are live first:
+**2 extensions are live on Chrome Web Store, with 18 more rolling out:**
 
 - **[NightSuite Dark Mode v1.1.5](https://chromewebstore.google.com/detail/dark-mode-for-google-shee/ifbikfbfpplaokkmpfdgafbneomepebn?utm_source=github&utm_medium=social&utm_campaign=profile_readme)** (CWS 5.0) - Dark theme for 20 Google Workspace apps + 150 light-only sites & custom domains, Light Sheet mode, per-click permissions.
 - **[SnapText OCR v1.1.0](https://chromewebstore.google.com/detail/copy-text-from-image-scre/gjelocpcdcoceefmeacmjgmhhedielid?utm_source=github&utm_medium=social&utm_campaign=profile_readme)** (CWS 5.0) - 100% offline local WASM OCR from images, screenshots, PDFs & YouTube pauses (EN/UK/RU built-in + 39 packs, up to 3-lang combos).
